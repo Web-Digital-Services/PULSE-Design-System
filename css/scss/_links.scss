@@ -53,6 +53,24 @@ p {
 }
 
 //Add arrow to end of link
+a.arrow {
+    &:after {
+        display: inline-block;
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        content: "\f105";
+        color: inherit;
+        margin-left: .3rem;
+        transition: .5s ease-out;
+    }
+
+    &:hover:after {
+        color: inherit;
+        transform: translatex(.2rem);
+    }
+}
+
+//Add arrow to end of link
 a.arrow-right {
     &:after {
         display: inline-block;
