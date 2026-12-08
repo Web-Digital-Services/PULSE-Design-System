@@ -43,6 +43,43 @@
     }
 }
 
+// Horizontal event listing
+.event.horizontal {
+    align-items: flex-start;
+    max-width: none;
+
+    > .date {
+        flex: 0 0 rem-calc(60px);
+        margin-right: rem-calc(20px);
+        color: $orange;
+
+        .day {
+            font-weight: 900;
+            font-size: rem-calc(40px);
+            margin-bottom: rem-calc(12px);
+        }
+        .month {
+            font-weight: 800;
+            font-size: rem-calc(22px);
+        }
+    }
+
+    .details {
+        min-width: 0;
+        padding-top: rem-calc(5px);
+
+        .name {
+            font-weight: 600;
+            line-height: 1.25;
+            color: $orange;
+        }
+        .date {
+            margin-right: 0;
+            line-height: 1.25;
+        }
+    }
+}
+
 a.event { 
     &.long { // Long event
         max-width: rem-calc(540px);

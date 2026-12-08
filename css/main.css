@@ -18484,6 +18484,38 @@ div.lines ol li .tags > li {
   max-width: none;
 }
 
+.event.horizontal {
+  align-items: flex-start;
+  max-width: none;
+}
+.event.horizontal > .date {
+  flex: 0 0 3.75rem;
+  margin-right: 1.25rem;
+  color: #AD4200;
+}
+.event.horizontal > .date .day {
+  font-weight: 900;
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+.event.horizontal > .date .month {
+  font-weight: 800;
+  font-size: 1.375rem;
+}
+.event.horizontal .details {
+  min-width: 0;
+  padding-top: 0.3125rem;
+}
+.event.horizontal .details .name {
+  font-weight: 600;
+  line-height: 1.25;
+  color: #AD4200;
+}
+.event.horizontal .details .date {
+  margin-right: 0;
+  line-height: 1.25;
+}
+
 a.event.long {
   max-width: 33.75rem;
   background: #FFF;
